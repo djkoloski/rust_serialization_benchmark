@@ -47,8 +47,8 @@ bin-proto = { version = "=1.1.0", features = ["prepend-tags"], optional = true }
 bitcode = { version = "=0.6.9", optional = true }
 borsh = { version = "=1.8.1", features = ["derive"], optional = true }
 buffa = { version = "=0.9.2", optional = true }
-capnp = { version = "=0.27.3", optional = true }
-cbor4ii = { version = "=1.2.4", features = [
+capnp = { version = "=0.28.3", optional = true }
+cbor4ii = { version = "=1.2.5", features = [
     "use_std",
     "serde1",
 ], optional = true }
@@ -66,8 +66,8 @@ minicbor = { version = "=2.3.1", optional = true, features = [
 ] }
 msgpacker = { version = "=0.7.2", optional = true }
 nanoserde = { version = "=0.2.1", optional = true }
-postcard = { version = "=1.1.3", features = ["alloc"], optional = true }
-prost = { version = "=0.14.4", optional = true }
+postcard = { version = "=1.2.0", features = ["alloc"], optional = true }
+prost = { version = "=0.14.6", optional = true }
 protobuf = { version = "=3.7.2", optional = true }
 # NOTE: remember to change this version here, in tools/config.json, down below
 # on protobuf4-codegen, and in protobuf4-generated/Cargo.toml. Protobuf codegen
@@ -78,8 +78,8 @@ protobuf4-generated = { path = "protobuf4-generated", optional = true }
 rkyv = { version = "=0.8.18", optional = true }
 rmp-serde = { version = "=1.3.1", optional = true }
 ron = { version = "=0.12.3", optional = true }
-savefile = { version = "=0.20.6", optional = true }
-savefile-derive = { version = "=0.20.6", optional = true }
+savefile = { version = "=0.20.7", optional = true }
+savefile-derive = { version = "=0.20.7", optional = true }
 serde_json = { version = "=1.0.154", features = [
     "float_roundtrip",
 ], optional = true }
@@ -172,10 +172,10 @@ rand_pcg = "0.3.1"
 
 [build-dependencies]
 buffa-build = { version = "=0.9.2", optional = true }
-capnpc = { version = "=0.27.0", optional = true }
+capnpc = { version = "=0.28.3", optional = true }
 eyre = { workspace = true }
 flatc-rust = { version = "=0.2.0", optional = true }
-prost-build = { version = "=0.14.4", optional = true }
+prost-build = { version = "=0.14.6", optional = true }
 protobuf-codegen = { version = "=3.7.2", optional = true }
 protobuf4-codegen = { package = "protobuf-codegen", version = "=4.36.2-release", optional = true }
 
