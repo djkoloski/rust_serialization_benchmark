@@ -366,17 +366,17 @@ function __wbg_get_imports() {
         },
         __wbindgen_generic_0000000000000001: function(arg0, arg1) {
             // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 367, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
-            const ret = makeMutClosure(arg0, arg1, _RINvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closuress2_1__6invokeNtB8_7JsValueINtNtCs2HSuHfO6Vu5_4core6result6ResultuNtB8_7JsErrorEKb1_ECsaYbKY0pHXLd_6js_sys);
+            const ret = makeMutClosure(arg0, arg1, _RINvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closuress2_1__6invokeNtB8_7JsValueINtNtCs0PWLhULnfvA_4core6result6ResultuNtB8_7JsErrorEKb1_ECshp1EU2nW0B6_6js_sys);
             return ret;
         },
         __wbindgen_generic_0000000000000002: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Ref(NamedExternref("Event"))], shim_idx: 240, ret: Unit, inner_ret: Some(Unit) }, mutable: false }) -> Externref`.
-            const ret = makeClosure(arg0, arg1, _RINvNvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closures1__1__6invokeNtNtNtCseazywjyFp1h_7web_sys8features9gen_Event5EventuKb1_ECs9nPaKG5L6Tj_3yew);
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Ref(NamedExternref("Event"))], shim_idx: 205, ret: Unit, inner_ret: Some(Unit) }, mutable: false }) -> Externref`.
+            const ret = makeClosure(arg0, arg1, _RINvNvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closures1__1__6invokeNtNtNtCs0LG69hoZtB4_7web_sys8features9gen_Event5EventuKb1_ECs24OTXFkE2ud_3yew);
             return ret;
         },
         __wbindgen_generic_0000000000000003: function(arg0, arg1) {
             // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 327, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
-            const ret = makeMutClosure(arg0, arg1, _RINvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closuress0_1__6invokeuKb1_ECs0cA6BFY4eSC_8gloo_net);
+            const ret = makeMutClosure(arg0, arg1, _RINvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closuress0_1__6invokeuKb1_ECseX746fK7K5b_8gloo_net);
             return ret;
         },
         __wbindgen_generic_0000000000000004: function(arg0, arg1) {
@@ -399,16 +399,16 @@ function __wbg_get_imports() {
     };
 }
 
-function _RINvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closuress0_1__6invokeuKb1_ECs0cA6BFY4eSC_8gloo_net(arg0, arg1) {
-    wasm._RINvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closuress0_1__6invokeuKb1_ECs0cA6BFY4eSC_8gloo_net(arg0, arg1);
+function _RINvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closuress0_1__6invokeuKb1_ECseX746fK7K5b_8gloo_net(arg0, arg1) {
+    wasm._RINvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closuress0_1__6invokeuKb1_ECseX746fK7K5b_8gloo_net(arg0, arg1);
 }
 
-function _RINvNvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closures1__1__6invokeNtNtNtCseazywjyFp1h_7web_sys8features9gen_Event5EventuKb1_ECs9nPaKG5L6Tj_3yew(arg0, arg1, arg2) {
-    wasm._RINvNvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closures1__1__6invokeNtNtNtCseazywjyFp1h_7web_sys8features9gen_Event5EventuKb1_ECs9nPaKG5L6Tj_3yew(arg0, arg1, arg2);
+function _RINvNvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closures1__1__6invokeNtNtNtCs0LG69hoZtB4_7web_sys8features9gen_Event5EventuKb1_ECs24OTXFkE2ud_3yew(arg0, arg1, arg2) {
+    wasm._RINvNvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closures1__1__6invokeNtNtNtCs0LG69hoZtB4_7web_sys8features9gen_Event5EventuKb1_ECs24OTXFkE2ud_3yew(arg0, arg1, arg2);
 }
 
-function _RINvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closuress2_1__6invokeNtB8_7JsValueINtNtCs2HSuHfO6Vu5_4core6result6ResultuNtB8_7JsErrorEKb1_ECsaYbKY0pHXLd_6js_sys(arg0, arg1, arg2) {
-    const ret = wasm._RINvNvNtNtCs5N3vg5ZsaE1_12wasm_bindgen7convert8closuress2_1__6invokeNtB8_7JsValueINtNtCs2HSuHfO6Vu5_4core6result6ResultuNtB8_7JsErrorEKb1_ECsaYbKY0pHXLd_6js_sys(arg0, arg1, arg2);
+function _RINvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closuress2_1__6invokeNtB8_7JsValueINtNtCs0PWLhULnfvA_4core6result6ResultuNtB8_7JsErrorEKb1_ECshp1EU2nW0B6_6js_sys(arg0, arg1, arg2) {
+    const ret = wasm._RINvNvNtNtCsfaEBuZs8uxh_12wasm_bindgen7convert8closuress2_1__6invokeNtB8_7JsValueINtNtCs0PWLhULnfvA_4core6result6ResultuNtB8_7JsErrorEKb1_ECshp1EU2nW0B6_6js_sys(arg0, arg1, arg2);
     if (ret[1]) {
         throw takeFromExternrefTable0(ret[0]);
     }
