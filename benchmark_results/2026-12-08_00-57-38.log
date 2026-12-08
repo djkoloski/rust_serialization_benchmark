@@ -1,0 +1,2099 @@
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+log/bin-proto/serialize time:   [2.6048 ms 2.6081 ms 2.6115 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high mild
+log/bin-proto/deserialize
+                        time:   [3.6668 ms 3.6694 ms 3.6720 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+log/bin-proto/size 1045784
+log/bin-proto/zlib 373127
+log/bin-proto/zstd 311553
+log/bin-proto/zstd_time time:   [3.2960 ms 3.2960 ms 3.2960 ms] 94 MB/s
+
+log/borsh/serialize     time:   [321.05 µs 321.36 µs 321.69 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+log/borsh/deserialize   time:   [1.9293 ms 1.9310 ms 1.9328 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low severe
+  4 (4.00%) low mild
+log/borsh/size 885780
+log/borsh/zlib 362204
+log/borsh/zstd 286248
+log/borsh/zstd_time time:   [2.7228 ms 2.7228 ms 2.7228 ms] 105 MB/s
+
+log/ciborium/serialize  time:   [1.6823 ms 1.6832 ms 1.6842 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+log/ciborium/deserialize
+                        time:   [7.2293 ms 7.2342 ms 7.2394 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+log/ciborium/size 1407835
+log/ciborium/zlib 403440
+log/ciborium/zstd 323561
+log/ciborium/zstd_time time:   [3.3281 ms 3.3281 ms 3.3281 ms] 97 MB/s
+
+log/flexon/serialize    time:   [1.4252 ms 1.4259 ms 1.4268 ms]
+Found 11 outliers among 100 measurements (11.00%)
+  9 (9.00%) high mild
+  2 (2.00%) high severe
+log/flexon/deserialize  time:   [2.6847 ms 2.6861 ms 2.6875 ms]
+log/flexon/size 1827461
+log/flexon/zlib 470560
+log/flexon/zstd 360727
+log/flexon/zstd_time time:   [4.2126 ms 4.2126 ms 4.2126 ms] 85 MB/s
+
+log/prost/serialize (populate + encode)
+                        time:   [2.0930 ms 2.0946 ms 2.0962 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+log/prost/serialize (encode)
+                        time:   [569.70 µs 570.76 µs 571.87 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+log/prost/deserialize (decode)
+                        time:   [2.7171 ms 2.7189 ms 2.7206 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+log/prost/deserialize (decode + convert)
+                        time:   [2.7780 ms 2.7800 ms 2.7820 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+log/prost/size 884628
+log/prost/zlib 363130
+log/prost/zstd 314959
+log/prost/zstd_time time:   [3.1539 ms 3.1539 ms 3.1539 ms] 99 MB/s
+
+log/protobuf/serialize (populate + encode)
+                        time:   [2.5419 ms 2.5437 ms 2.5456 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+log/protobuf/serialize (encode)
+                        time:   [748.12 µs 748.87 µs 749.64 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+log/protobuf/deserialize (decode)
+                        time:   [3.0649 ms 3.0667 ms 3.0686 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+log/protobuf/deserialize (decode + convert)
+                        time:   [3.1287 ms 3.1304 ms 3.1322 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+log/protobuf/size 884628
+log/protobuf/zlib 363130
+log/protobuf/zstd 314959
+log/protobuf/zstd_time time:   [3.1359 ms 3.1359 ms 3.1359 ms] 100 MB/s
+
+log/protobuf4/serialize (populate + encode)
+                        time:   [6.7698 ms 6.7738 ms 6.7783 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  3 (3.00%) high mild
+  5 (5.00%) high severe
+log/protobuf4/serialize (encode)
+                        time:   [1.5122 ms 1.5130 ms 1.5139 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+log/protobuf4/deserialize (decode, unvalidated)
+                        time:   [2.1801 ms 2.1815 ms 2.1832 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+log/protobuf4/deserialize (decode + convert)
+                        time:   [5.4236 ms 5.4273 ms 5.4312 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  8 (8.00%) high mild
+log/protobuf4/size 884628
+log/protobuf4/zlib 363130
+log/protobuf4/zstd 314959
+log/protobuf4/zstd_time time:   [3.1060 ms 3.1060 ms 3.1060 ms] 101 MB/s
+
+log/savefile/serialize  time:   [131.29 µs 131.37 µs 131.45 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  7 (7.00%) high mild
+  2 (2.00%) high severe
+log/savefile/deserialize
+                        time:   [1.7839 ms 1.7853 ms 1.7870 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+log/savefile/size 1045800
+log/savefile/zlib 373139
+log/savefile/zstd 311562
+log/savefile/zstd_time time:   [3.0397 ms 3.0397 ms 3.0397 ms] 102 MB/s
+
+log/serde_json/serialize
+                        time:   [2.3461 ms 2.3535 ms 2.3626 ms]
+Found 13 outliers among 100 measurements (13.00%)
+  5 (5.00%) high mild
+  8 (8.00%) high severe
+log/serde_json/deserialize
+                        time:   [4.6380 ms 4.6413 ms 4.6450 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high severe
+log/serde_json/size 1827461
+log/serde_json/zlib 470560
+log/serde_json/zstd 360727
+log/serde_json/zstd_time time:   [4.1923 ms 4.1923 ms 4.1923 ms] 86 MB/s
+
+log/simd-json/serialize time:   [1.4557 ms 1.4563 ms 1.4569 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+log/simd-json/deserialize
+                        time:   [3.9318 ms 3.9347 ms 3.9382 ms]
+Found 11 outliers among 100 measurements (11.00%)
+  5 (5.00%) high mild
+  6 (6.00%) high severe
+log/simd-json/size 1827461
+log/simd-json/zlib 470560
+log/simd-json/zstd 360727
+log/simd-json/zstd_time time:   [4.3017 ms 4.3017 ms 4.3017 ms] 83 MB/s
+
+log/nanoserde/serialize time:   [181.73 µs 181.91 µs 182.10 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+log/nanoserde/deserialize
+                        time:   [1.8367 ms 1.8379 ms 1.8392 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+log/nanoserde/size 1045784
+log/nanoserde/zlib 373127
+log/nanoserde/zstd 311553
+log/nanoserde/zstd_time time:   [3.0093 ms 3.0093 ms 3.0093 ms] 103 MB/s
+
+log/bilrost/serialize (encode)
+                        time:   [305.48 µs 305.62 µs 305.79 µs]
+Found 13 outliers among 100 measurements (13.00%)
+  4 (4.00%) low mild
+  3 (3.00%) high mild
+  6 (6.00%) high severe
+log/bilrost/serialize (prepend)
+                        time:   [284.50 µs 286.78 µs 290.82 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+log/bilrost/deserialize time:   [2.2421 ms 2.2433 ms 2.2445 ms]
+log/bilrost/size 804955
+log/bilrost/zlib 328941
+log/bilrost/zstd 284849
+log/bilrost/zstd_time time:   [2.6509 ms 2.6509 ms 2.6509 ms] 107 MB/s
+
+log/bilrost/borrow      time:   [755.82 µs 756.26 µs 756.68 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+log/bitcode/serialize   time:   [161.85 µs 162.00 µs 162.17 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+log/bitcode/deserialize time:   [1.4304 ms 1.4392 ms 1.4568 ms]
+Found 12 outliers among 100 measurements (12.00%)
+  2 (2.00%) low mild
+  6 (6.00%) high mild
+  4 (4.00%) high severe
+log/bitcode/size 703710
+log/bitcode/zlib 288826
+log/bitcode/zstd 227322
+log/bitcode/zstd_time time:   [1.7625 ms 1.7625 ms 1.7625 ms] 128 MB/s
+
+log/bitcode/borrow      time:   [43.353 µs 43.396 µs 43.444 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  1 (1.00%) low severe
+  6 (6.00%) high mild
+  2 (2.00%) high severe
+
+log/cbor4ii/serialize   time:   [362.34 µs 362.61 µs 362.88 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+log/cbor4ii/deserialize time:   [4.0976 ms 4.0992 ms 4.1011 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+log/cbor4ii/size 1407835
+log/cbor4ii/zlib 403440
+log/cbor4ii/zstd 323561
+log/cbor4ii/zstd_time time:   [3.3600 ms 3.3600 ms 3.3600 ms] 96 MB/s
+
+log/cbor4ii/borrow      time:   [2.6534 ms 2.6546 ms 2.6559 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+
+log/flexbuffers/serialize
+                        time:   [4.6328 ms 4.6367 ms 4.6410 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+log/flexbuffers/deserialize
+                        time:   [5.1938 ms 5.1978 ms 5.2020 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+log/flexbuffers/size 1829756
+log/flexbuffers/zlib 714318
+log/flexbuffers/zstd 691541
+log/flexbuffers/zstd_time time:   [6.1238 ms 6.1238 ms 6.1238 ms] 112 MB/s
+
+log/flexbuffers/borrow  time:   [3.8366 ms 3.8397 ms 3.8430 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+
+log/minicbor/serialize  time:   [303.72 µs 303.92 µs 304.14 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+log/minicbor/deserialize
+                        time:   [2.4158 ms 2.4174 ms 2.4191 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+log/minicbor/size 817830
+log/minicbor/zlib 332671
+log/minicbor/zstd 284034
+log/minicbor/zstd_time time:   [2.8844 ms 2.8844 ms 2.8844 ms] 98 MB/s
+
+log/minicbor/borrow     time:   [1.0758 ms 1.0770 ms 1.0782 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high severe
+
+log/msgpacker/serialize time:   [274.05 µs 274.24 µs 274.41 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+log/msgpacker/deserialize
+                        time:   [2.1593 ms 2.1608 ms 2.1624 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+log/msgpacker/size 764996
+log/msgpacker/zlib 315291
+log/msgpacker/zstd 264212
+log/msgpacker/zstd_time time:   [2.5944 ms 2.5944 ms 2.5944 ms] 101 MB/s
+
+log/msgpacker/borrow    time:   [794.32 µs 794.82 µs 795.39 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+
+log/postcard/serialize  time:   [271.75 µs 272.27 µs 272.93 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  6 (6.00%) high severe
+log/postcard/deserialize
+                        time:   [1.9468 ms 1.9478 ms 1.9488 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+log/postcard/size 724953
+log/postcard/zlib 302399
+log/postcard/zstd 252968
+log/postcard/zstd_time time:   [2.3329 ms 2.3329 ms 2.3329 ms] 108 MB/s
+
+log/postcard/borrow     time:   [507.63 µs 507.96 µs 508.32 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+
+log/buffa/serialize (populate + encode)
+                        time:   [2.1334 ms 2.1346 ms 2.1358 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+log/buffa/serialize (encode)
+                        time:   [730.87 µs 731.15 µs 731.45 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) low severe
+  3 (3.00%) high mild
+log/buffa/deserialize (decode)
+                        time:   [2.4271 ms 2.4286 ms 2.4304 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+log/buffa/deserialize (decode + convert)
+                        time:   [2.4942 ms 2.4959 ms 2.4977 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+log/buffa/size 884628
+log/buffa/zlib 363130
+log/buffa/zstd 314959
+log/buffa/zstd_time time:   [3.1953 ms 3.1953 ms 3.1953 ms] 98 MB/s
+
+log/buffa/borrow        time:   [1.2793 ms 1.2803 ms 1.2812 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low severe
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+
+log/rmp-serde/serialize time:   [997.48 µs 998.48 µs 999.53 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+log/rmp-serde/deserialize
+                        time:   [2.4831 ms 2.4843 ms 2.4857 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+log/rmp-serde/size 784997
+log/rmp-serde/zlib 325384
+log/rmp-serde/zstd 277608
+log/rmp-serde/zstd_time time:   [2.7201 ms 2.7201 ms 2.7201 ms] 102 MB/s
+
+log/rmp-serde/borrow    time:   [1.1091 ms 1.1099 ms 1.1107 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+
+log/ron/serialize       time:   [6.2263 ms 6.2409 ms 6.2590 ms]
+Found 10 outliers among 100 measurements (10.00%)
+  5 (5.00%) high mild
+  5 (5.00%) high severe
+log/ron/deserialize     time:   [18.186 ms 18.219 ms 18.266 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+log/ron/size 1607459
+log/ron/zlib 449158
+log/ron/zstd 349324
+log/ron/zstd_time time:   [4.2337 ms 4.2337 ms 4.2337 ms] 82 MB/s
+
+log/ron/borrow          time:   [16.550 ms 16.561 ms 16.572 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+
+log/serde-zap/serialize time:   [142.73 µs 142.89 µs 143.06 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+log/serde-zap/deserialize
+                        time:   [1.9458 ms 1.9471 ms 1.9484 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+log/serde-zap/size 741295
+log/serde-zap/zlib 303944
+log/serde-zap/zstd 256422
+log/serde-zap/zstd_time time:   [2.3816 ms 2.3816 ms 2.3816 ms] 107 MB/s
+
+log/serde-zap/borrow    time:   [483.53 µs 483.90 µs 484.27 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) low severe
+  2 (2.00%) high mild
+
+log/wincode/serialize   time:   [140.82 µs 140.86 µs 140.92 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+log/wincode/deserialize time:   [1.6292 ms 1.6299 ms 1.6306 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  5 (5.00%) high mild
+  4 (4.00%) high severe
+log/wincode/size 1045784
+log/wincode/zlib 373127
+log/wincode/zstd 311553
+log/wincode/zstd_time time:   [3.0399 ms 3.0399 ms 3.0399 ms] 102 MB/s
+
+log/wincode/borrow      time:   [346.61 µs 346.90 µs 347.21 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+
+log/zerompk/serialize   time:   [274.27 µs 274.45 µs 274.67 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+log/zerompk/deserialize time:   [2.0277 ms 2.0288 ms 2.0299 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+log/zerompk/size 784997
+log/zerompk/zlib 325384
+log/zerompk/zstd 277608
+log/zerompk/zstd_time time:   [2.7271 ms 2.7271 ms 2.7271 ms] 101 MB/s
+
+log/zerompk/borrow      time:   [717.11 µs 717.41 µs 717.75 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+
+log/capnp/serialize     time:   [440.28 µs 440.52 µs 440.78 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+log/capnp/access (validated on-demand with error)
+                        time:   [47.534 ns 47.560 ns 47.589 ns]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+log/capnp/read (validated on-demand with error)
+                        time:   [88.061 µs 88.131 µs 88.211 µs]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low mild
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+log/capnp/size 1443216
+log/capnp/zlib 513986
+log/capnp/zstd 426532
+log/capnp/zstd_time time:   [4.5829 ms 4.5829 ms 4.5829 ms] 93 MB/s
+
+log/capnp/serialize (packed)
+                        time:   [1.1016 ms 1.1035 ms 1.1054 ms]
+Found 10 outliers among 100 measurements (10.00%)
+  4 (4.00%) low severe
+  4 (4.00%) low mild
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+log/capnp/read (packed) time:   [607.05 µs 607.34 µs 607.67 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+log/capnp/size (packed) 1046865
+log/capnp/zlib (packed) 481681
+log/capnp/zstd (packed) 458024
+log/capnp/zstd_time (packed) time:   [3.8170 ms 3.8170 ms 3.8170 ms] 119 MB/s
+
+log/flatbuffers/serialize
+                        time:   [702.11 µs 702.91 µs 703.77 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+log/flatbuffers/access (unvalidated)
+                        time:   [1.1149 ns 1.1231 ns 1.1394 ns]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low severe
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+log/flatbuffers/access (validated upfront with error)
+                        time:   [1.3869 ms 1.3876 ms 1.3885 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+log/flatbuffers/read (unvalidated)
+                        time:   [32.036 µs 32.064 µs 32.099 µs]
+Found 8 outliers among 100 measurements (8.00%)
+  3 (3.00%) high mild
+  5 (5.00%) high severe
+log/flatbuffers/read (validated upfront with error)
+                        time:   [1.4101 ms 1.4113 ms 1.4130 ms]
+Found 11 outliers among 100 measurements (11.00%)
+  6 (6.00%) high mild
+  5 (5.00%) high severe
+log/flatbuffers/size 1276368
+log/flatbuffers/zlib 468539
+log/flatbuffers/zstd 388381
+log/flatbuffers/zstd_time time:   [3.5181 ms 3.5181 ms 3.5181 ms] 110 MB/s
+
+log/rkyv/serialize      time:   [225.25 µs 225.41 µs 225.62 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+log/rkyv/access (unvalidated)
+                        time:   [536.17 ps 536.53 ps 536.91 ps]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+log/rkyv/access (validated upfront with error)
+                        time:   [342.00 µs 342.32 µs 342.63 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+log/rkyv/read (unvalidated)
+                        time:   [7.8121 µs 7.8147 µs 7.8177 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+log/rkyv/read (validated upfront with error)
+                        time:   [348.63 µs 348.82 µs 349.02 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+log/rkyv/update (unvalidated)
+                        time:   [7.6833 µs 7.6889 µs 7.6941 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+log/rkyv/deserialize (unvalidated)
+                        time:   [1.4637 ms 1.4644 ms 1.4652 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+log/rkyv/deserialize (validated upfront with error)
+                        time:   [1.8127 ms 1.8137 ms 1.8146 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+log/rkyv/size 1011488
+log/rkyv/zlib 393526
+log/rkyv/zstd 325965
+log/rkyv/zstd_time time:   [3.2843 ms 3.2843 ms 3.2843 ms] 99 MB/s
+
+mesh/bin-proto/serialize
+                        time:   [5.3810 ms 5.3866 ms 5.3925 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+mesh/bin-proto/deserialize
+                        time:   [6.9338 ms 6.9384 ms 6.9433 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mesh/bin-proto/size 6000008
+mesh/bin-proto/zlib 5378500
+mesh/bin-proto/zstd 5346908
+mesh/bin-proto/zstd_time time:   [7.1031 ms 7.1031 ms 7.1031 ms] 752 MB/s
+
+mesh/borsh/serialize    time:   [3.4103 ms 3.4156 ms 3.4212 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mesh/borsh/deserialize  time:   [3.4671 ms 3.4689 ms 3.4709 ms]
+Found 11 outliers among 100 measurements (11.00%)
+  9 (9.00%) high mild
+  2 (2.00%) high severe
+mesh/borsh/size 6000004
+mesh/borsh/zlib 5378496
+mesh/borsh/zstd 5346866
+mesh/borsh/zstd_time time:   [7.2468 ms 7.2468 ms 7.2468 ms] 737 MB/s
+
+mesh/ciborium/serialize time:   [37.737 ms 37.753 ms 37.770 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+mesh/ciborium/deserialize
+                        time:   [67.024 ms 67.075 ms 67.128 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mesh/ciborium/size 13122324
+mesh/ciborium/zlib 7524660
+mesh/ciborium/zstd 6759128
+mesh/ciborium/zstd_time time:   [65.8572 ms 65.8572 ms 65.8572 ms] 102 MB/s
+
+mesh/flexon/serialize   time:   [58.477 ms 58.515 ms 58.555 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+mesh/flexon/deserialize time:   [36.531 ms 36.574 ms 36.620 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mesh/flexon/size 26192883
+mesh/flexon/zlib 9566084
+mesh/flexon/zstd 8584671
+mesh/flexon/zstd_time time:   [124.2637 ms 124.2637 ms 124.2637 ms] 69 MB/s
+
+mesh/prost/serialize (populate + encode)
+                        time:   [4.5894 ms 4.5947 ms 4.6010 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+mesh/prost/serialize (encode)
+                        time:   [3.9644 ms 3.9706 ms 3.9772 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+mesh/prost/deserialize (decode)
+                        time:   [9.3922 ms 9.4031 ms 9.4149 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+mesh/prost/deserialize (decode + convert)
+                        time:   [9.7621 ms 9.7750 ms 9.7882 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+mesh/prost/size 8750000
+mesh/prost/zlib 6665735
+mesh/prost/zstd 6421877
+mesh/prost/zstd_time time:   [50.6641 ms 50.6641 ms 50.6641 ms] 126 MB/s
+
+mesh/protobuf/serialize (populate + encode)
+                        time:   [27.612 ms 27.648 ms 27.686 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  1 (1.00%) low mild
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+mesh/protobuf/serialize (encode)
+                        time:   [10.314 ms 10.336 ms 10.358 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) low mild
+  1 (1.00%) high mild
+mesh/protobuf/deserialize (decode)
+                        time:   [25.493 ms 25.614 ms 25.737 ms]
+mesh/protobuf/deserialize (decode + convert)
+                        time:   [25.871 ms 25.992 ms 26.112 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) low mild
+mesh/protobuf/size 8750000
+mesh/protobuf/zlib 6665735
+mesh/protobuf/zstd 6421877
+mesh/protobuf/zstd_time time:   [50.2050 ms 50.2050 ms 50.2050 ms] 127 MB/s
+
+mesh/protobuf4/serialize (populate + encode)
+                        time:   [123.34 ms 123.79 ms 124.28 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+mesh/protobuf4/serialize (encode)
+                        time:   [36.657 ms 36.949 ms 37.249 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mesh/protobuf4/deserialize (decode, unvalidated)
+                        time:   [26.351 ms 26.380 ms 26.410 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+mesh/protobuf4/deserialize (decode + convert)
+                        time:   [47.298 ms 47.337 ms 47.377 ms]
+mesh/protobuf4/size 8750000
+mesh/protobuf4/zlib 6665735
+mesh/protobuf4/zstd 6421877
+mesh/protobuf4/zstd_time time:   [53.6777 ms 53.6777 ms 53.6777 ms] 119 MB/s
+
+mesh/savefile/serialize time:   [388.69 µs 390.32 µs 392.02 µs]
+mesh/savefile/deserialize
+                        time:   [409.07 µs 409.32 µs 409.53 µs]
+Found 14 outliers among 100 measurements (14.00%)
+  8 (8.00%) low severe
+  4 (4.00%) low mild
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mesh/savefile/size 6000024
+mesh/savefile/zlib 5378519
+mesh/savefile/zstd 5346896
+mesh/savefile/zstd_time time:   [7.6287 ms 7.6287 ms 7.6287 ms] 700 MB/s
+
+mesh/serde_json/serialize
+                        time:   [62.750 ms 62.820 ms 62.903 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+mesh/serde_json/deserialize
+                        time:   [69.794 ms 69.860 ms 69.928 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mesh/serde_json/size 26192883
+mesh/serde_json/zlib 9566084
+mesh/serde_json/zstd 8584671
+mesh/serde_json/zstd_time time:   [126.3630 ms 126.3630 ms 126.3630 ms] 67 MB/s
+
+mesh/simd-json/serialize
+                        time:   [41.747 ms 41.784 ms 41.825 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  3 (3.00%) high mild
+  6 (6.00%) high severe
+mesh/simd-json/deserialize
+                        time:   [90.173 ms 90.468 ms 90.758 ms]
+mesh/simd-json/size 26192883
+mesh/simd-json/zlib 9566084
+mesh/simd-json/zstd 8584671
+mesh/simd-json/zstd_time time:   [126.0231 ms 126.0231 ms 126.0231 ms] 68 MB/s
+
+mesh/nanoserde/serialize
+                        time:   [1.5485 ms 1.5503 ms 1.5524 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+mesh/nanoserde/deserialize
+                        time:   [584.86 µs 585.32 µs 585.79 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+mesh/nanoserde/size 6000008
+mesh/nanoserde/zlib 5378500
+mesh/nanoserde/zstd 5346908
+mesh/nanoserde/zstd_time time:   [7.2961 ms 7.2961 ms 7.2961 ms] 732 MB/s
+
+mesh/bilrost/serialize (encode)
+                        time:   [3.7626 ms 3.7676 ms 3.7729 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mesh/bilrost/serialize (prepend)
+                        time:   [3.7191 ms 3.7243 ms 3.7302 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+mesh/bilrost/deserialize
+                        time:   [5.8491 ms 5.8602 ms 5.8725 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) high mild
+  5 (5.00%) high severe
+mesh/bilrost/size 8625005
+mesh/bilrost/zlib 6443961
+mesh/bilrost/zstd 6231572
+mesh/bilrost/zstd_time time:   [51.0039 ms 51.0039 ms 51.0039 ms] 122 MB/s
+
+mesh/bitcode/serialize  time:   [884.56 µs 885.47 µs 886.49 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mesh/bitcode/deserialize
+                        time:   [561.48 µs 562.00 µs 562.70 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+mesh/bitcode/size 6000006
+mesh/bitcode/zlib 5182295
+mesh/bitcode/zstd 4921841
+mesh/bitcode/zstd_time time:   [11.7167 ms 11.7167 ms 11.7167 ms] 420 MB/s
+
+mesh/cbor4ii/serialize  time:   [4.4648 ms 4.4735 ms 4.4823 ms]
+mesh/cbor4ii/deserialize
+                        time:   [35.254 ms 35.284 ms 35.316 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+mesh/cbor4ii/size 13125016
+mesh/cbor4ii/zlib 7524114
+mesh/cbor4ii/zstd 6757437
+mesh/cbor4ii/zstd_time time:   [65.8631 ms 65.8631 ms 65.8631 ms] 102 MB/s
+
+mesh/flexbuffers/serialize
+                        time:   [71.600 ms 71.743 ms 71.910 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  2 (2.00%) high mild
+  7 (7.00%) high severe
+mesh/flexbuffers/deserialize
+                        time:   [48.936 ms 48.988 ms 49.047 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+mesh/flexbuffers/size 26609424
+mesh/flexbuffers/zlib 11901040
+mesh/flexbuffers/zstd 12486322
+mesh/flexbuffers/zstd_time time:   [118.0229 ms 118.0229 ms 118.0229 ms] 105 MB/s
+
+mesh/minicbor/serialize time:   [2.3392 ms 2.3443 ms 2.3495 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+mesh/minicbor/deserialize
+                        time:   [8.4943 ms 8.5035 ms 8.5144 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+mesh/minicbor/size 8125006
+mesh/minicbor/zlib 6494907
+mesh/minicbor/zstd 6390894
+mesh/minicbor/zstd_time time:   [51.6253 ms 51.6253 ms 51.6253 ms] 123 MB/s
+
+mesh/msgpacker/serialize
+                        time:   [579.83 µs 580.58 µs 581.55 µs]
+Found 15 outliers among 100 measurements (15.00%)
+  1 (1.00%) low severe
+  9 (9.00%) high mild
+  5 (5.00%) high severe
+mesh/msgpacker/deserialize
+                        time:   [3.3517 ms 3.3536 ms 3.3559 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) high mild
+  5 (5.00%) high severe
+mesh/msgpacker/size 7500005
+mesh/msgpacker/zlib 6058442
+mesh/msgpacker/zstd 6014500
+mesh/msgpacker/zstd_time time:   [9.2007 ms 9.2007 ms 9.2007 ms] 653 MB/s
+
+mesh/postcard/serialize time:   [404.31 µs 404.68 µs 405.14 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+mesh/postcard/deserialize
+                        time:   [1.2763 ms 1.2777 ms 1.2795 ms]
+Found 11 outliers among 100 measurements (11.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+  6 (6.00%) high severe
+mesh/postcard/size 6000003
+mesh/postcard/zlib 5378495
+mesh/postcard/zstd 5346897
+mesh/postcard/zstd_time time:   [7.3125 ms 7.3125 ms 7.3125 ms] 731 MB/s
+
+mesh/buffa/serialize (populate + encode)
+                        time:   [7.3699 ms 7.3763 ms 7.3831 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+mesh/buffa/serialize (encode)
+                        time:   [5.0921 ms 5.0986 ms 5.1066 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+mesh/buffa/deserialize (decode)
+                        time:   [9.7695 ms 9.8258 ms 9.8820 ms]
+mesh/buffa/deserialize (decode + convert)
+                        time:   [9.6410 ms 9.6792 ms 9.7177 ms]
+mesh/buffa/size 8750000
+mesh/buffa/zlib 6665735
+mesh/buffa/zstd 6421877
+mesh/buffa/zstd_time time:   [50.0970 ms 50.0970 ms 50.0970 ms] 128 MB/s
+
+mesh/rmp-serde/serialize
+                        time:   [11.572 ms 11.582 ms 11.594 ms]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low severe
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+mesh/rmp-serde/deserialize
+                        time:   [8.0634 ms 8.0689 ms 8.0752 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mesh/rmp-serde/size 8125006
+mesh/rmp-serde/zlib 6494876
+mesh/rmp-serde/zstd 6391037
+mesh/rmp-serde/zstd_time time:   [45.4476 ms 45.4476 ms 45.4476 ms] 140 MB/s
+
+mesh/ron/serialize      time:   [131.16 ms 131.27 ms 131.41 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  5 (5.00%) high mild
+  4 (4.00%) high severe
+mesh/ron/deserialize    time:   [353.14 ms 353.42 ms 353.73 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) high mild
+  5 (5.00%) high severe
+mesh/ron/size 22192583
+mesh/ron/zlib 8971224
+mesh/ron/zstd 8138029
+mesh/ron/zstd_time time:   [116.2573 ms 116.2573 ms 116.2573 ms] 70 MB/s
+
+mesh/serde-zap/serialize
+                        time:   [404.53 µs 405.00 µs 405.57 µs]
+Found 10 outliers among 100 measurements (10.00%)
+  5 (5.00%) high mild
+  5 (5.00%) high severe
+mesh/serde-zap/deserialize
+                        time:   [1.1304 ms 1.1311 ms 1.1321 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+mesh/serde-zap/size 6000005
+mesh/serde-zap/zlib 5378497
+mesh/serde-zap/zstd 5346882
+mesh/serde-zap/zstd_time time:   [7.1510 ms 7.1510 ms 7.1510 ms] 747 MB/s
+
+mesh/wincode/serialize  time:   [403.79 µs 403.97 µs 404.19 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+mesh/wincode/deserialize
+                        time:   [404.12 µs 404.35 µs 404.58 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+mesh/wincode/size 6000008
+mesh/wincode/zlib 5378500
+mesh/wincode/zstd 5346908
+mesh/wincode/zstd_time time:   [7.2630 ms 7.2630 ms 7.2630 ms] 736 MB/s
+
+mesh/zerompk/serialize  time:   [660.08 µs 660.94 µs 662.13 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+mesh/zerompk/deserialize
+                        time:   [2.2439 ms 2.2465 ms 2.2496 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+mesh/zerompk/size 8125006
+mesh/zerompk/zlib 6494876
+mesh/zerompk/zstd 6391037
+mesh/zerompk/zstd_time time:   [47.0155 ms 47.0155 ms 47.0155 ms] 135 MB/s
+
+mesh/capnp/serialize    time:   [7.2692 ms 7.2780 ms 7.2870 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+mesh/capnp/access (validated on-demand with error)
+                        time:   [62.124 ns 62.198 ns 62.298 ns]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  5 (5.00%) high severe
+mesh/capnp/read (validated on-demand with error)
+                        time:   [1.3587 ms 1.3614 ms 1.3645 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+mesh/capnp/size 14000088
+mesh/capnp/zlib 7130367
+mesh/capnp/zstd 6046182
+mesh/capnp/zstd_time time:   [59.2735 ms 59.2735 ms 59.2735 ms] 102 MB/s
+
+mesh/capnp/serialize (packed)
+                        time:   [14.384 ms 14.408 ms 14.435 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+mesh/capnp/read (packed)
+                        time:   [8.2681 ms 8.2826 ms 8.2981 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+mesh/capnp/size (packed) 10401737
+mesh/capnp/zlib (packed) 7308001
+mesh/capnp/zstd (packed) 7922110
+mesh/capnp/zstd_time (packed) time:   [48.0055 ms 48.0055 ms 48.0055 ms] 165 MB/s
+
+mesh/flatbuffers/serialize
+                        time:   [592.93 µs 593.26 µs 593.60 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low mild
+  5 (5.00%) high severe
+mesh/flatbuffers/access (unvalidated)
+                        time:   [1.1104 ns 1.1117 ns 1.1130 ns]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low severe
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+mesh/flatbuffers/access (validated upfront with error)
+                        time:   [34.933 ns 34.973 ns 35.017 ns]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+mesh/flatbuffers/read (unvalidated)
+                        time:   [28.878 µs 28.930 µs 28.991 µs]
+Found 15 outliers among 100 measurements (15.00%)
+  2 (2.00%) high mild
+  13 (13.00%) high severe
+mesh/flatbuffers/read (validated upfront with error)
+                        time:   [35.587 µs 35.760 µs 35.970 µs]
+Found 13 outliers among 100 measurements (13.00%)
+  3 (3.00%) high mild
+  10 (10.00%) high severe
+mesh/flatbuffers/size 6000024
+mesh/flatbuffers/zlib 5378434
+mesh/flatbuffers/zstd 5346878
+mesh/flatbuffers/zstd_time time:   [7.5365 ms 7.5365 ms 7.5365 ms] 709 MB/s
+
+mesh/rkyv/serialize     time:   [407.68 µs 408.90 µs 410.40 µs]
+mesh/rkyv/access (unvalidated)
+                        time:   [539.05 ps 541.42 ps 544.52 ps]
+Found 9 outliers among 100 measurements (9.00%)
+  1 (1.00%) high mild
+  8 (8.00%) high severe
+mesh/rkyv/access (validated upfront with error)
+                        time:   [3.6897 ns 3.6930 ns 3.6964 ns]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+mesh/rkyv/read (unvalidated)
+                        time:   [19.297 µs 19.308 µs 19.318 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+mesh/rkyv/read (validated upfront with error)
+                        time:   [20.542 µs 20.773 µs 21.016 µs]
+Found 16 outliers among 100 measurements (16.00%)
+  16 (16.00%) low mild
+mesh/rkyv/update (unvalidated)
+                        time:   [202.69 µs 202.88 µs 203.08 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+mesh/rkyv/deserialize (unvalidated)
+                        time:   [406.99 µs 407.44 µs 407.90 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+mesh/rkyv/deserialize (validated upfront with error)
+                        time:   [406.95 µs 407.24 µs 407.55 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) low mild
+mesh/rkyv/size 6000008
+mesh/rkyv/zlib 5378500
+mesh/rkyv/zstd 5346872
+mesh/rkyv/zstd_time time:   [7.1902 ms 7.1902 ms 7.1902 ms] 743 MB/s
+
+minecraft_savedata/bin-proto/serialize
+                        time:   [1.2181 ms 1.2190 ms 1.2199 ms]
+Found 10 outliers among 100 measurements (10.00%)
+  4 (4.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/bin-proto/deserialize
+                        time:   [2.4341 ms 2.4355 ms 2.4370 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+minecraft_savedata/bin-proto/size 566975
+minecraft_savedata/bin-proto/zlib 239350
+minecraft_savedata/bin-proto/zstd 231475
+minecraft_savedata/bin-proto/zstd_time time:   [1.7753 ms 1.7753 ms 1.7753 ms] 130 MB/s
+
+minecraft_savedata/borsh/serialize
+                        time:   [357.51 µs 357.77 µs 358.09 µs]
+Found 15 outliers among 100 measurements (15.00%)
+  5 (5.00%) high mild
+  10 (10.00%) high severe
+minecraft_savedata/borsh/deserialize
+                        time:   [1.5220 ms 1.5234 ms 1.5251 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/borsh/size 446595
+minecraft_savedata/borsh/zlib 234236
+minecraft_savedata/borsh/zstd 209834
+minecraft_savedata/borsh/zstd_time time:   [1.4057 ms 1.4057 ms 1.4057 ms] 149 MB/s
+
+minecraft_savedata/ciborium/serialize
+                        time:   [2.2555 ms 2.2565 ms 2.2575 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high severe
+minecraft_savedata/ciborium/deserialize
+                        time:   [6.5089 ms 6.5121 ms 6.5165 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  3 (3.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/ciborium/size 1109821
+minecraft_savedata/ciborium/zlib 344751
+minecraft_savedata/ciborium/zstd 274345
+minecraft_savedata/ciborium/zstd_time time:   [2.4501 ms 2.4501 ms 2.4501 ms] 111 MB/s
+
+minecraft_savedata/flexon/serialize
+                        time:   [1.7782 ms 1.7796 ms 1.7811 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+minecraft_savedata/flexon/deserialize
+                        time:   [3.2997 ms 3.3036 ms 3.3083 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  3 (3.00%) high mild
+  5 (5.00%) high severe
+minecraft_savedata/flexon/size 1623191
+minecraft_savedata/flexon/zlib 466527
+minecraft_savedata/flexon/zstd 359157
+minecraft_savedata/flexon/zstd_time time:   [4.2573 ms 4.2573 ms 4.2573 ms] 84 MB/s
+
+minecraft_savedata/prost/serialize (populate + encode)
+                        time:   [2.4004 ms 2.4036 ms 2.4073 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/prost/serialize (encode)
+                        time:   [878.28 µs 879.28 µs 880.28 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  2 (2.00%) low severe
+  1 (1.00%) low mild
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/prost/deserialize (decode)
+                        time:   [2.8228 ms 2.8263 ms 2.8304 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/prost/deserialize (decode + convert)
+                        time:   [2.8849 ms 2.8881 ms 2.8920 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/prost/size 596811
+minecraft_savedata/prost/zlib 305319
+minecraft_savedata/prost/zstd 268737
+minecraft_savedata/prost/zstd_time time:   [2.0869 ms 2.0869 ms 2.0869 ms] 128 MB/s
+
+minecraft_savedata/protobuf/serialize (populate + encode)
+                        time:   [2.6601 ms 2.6649 ms 2.6707 ms]
+Found 11 outliers among 100 measurements (11.00%)
+  6 (6.00%) high mild
+  5 (5.00%) high severe
+minecraft_savedata/protobuf/serialize (encode)
+                        time:   [916.45 µs 917.87 µs 919.53 µs]
+Found 15 outliers among 100 measurements (15.00%)
+  4 (4.00%) high mild
+  11 (11.00%) high severe
+minecraft_savedata/protobuf/deserialize (decode)
+                        time:   [3.0273 ms 3.0298 ms 3.0330 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/protobuf/deserialize (decode + convert)
+                        time:   [3.2084 ms 3.2108 ms 3.2135 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/protobuf/size 596811
+minecraft_savedata/protobuf/zlib 305319
+minecraft_savedata/protobuf/zstd 268737
+minecraft_savedata/protobuf/zstd_time time:   [2.1572 ms 2.1572 ms 2.1572 ms] 124 MB/s
+
+minecraft_savedata/protobuf4/serialize (populate + encode)
+                        time:   [6.3724 ms 6.4281 ms 6.5293 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/protobuf4/serialize (encode)
+                        time:   [1.5233 ms 1.5245 ms 1.5258 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/protobuf4/deserialize (decode, unvalidated)
+                        time:   [2.1530 ms 2.1551 ms 2.1577 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/protobuf4/deserialize (decode + convert)
+                        time:   [4.8936 ms 4.8978 ms 4.9028 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/protobuf4/size 596811
+minecraft_savedata/protobuf4/zlib 305319
+minecraft_savedata/protobuf4/zstd 268737
+minecraft_savedata/protobuf4/zstd_time time:   [2.1347 ms 2.1347 ms 2.1347 ms] 125 MB/s
+
+minecraft_savedata/savefile/serialize
+                        time:   [159.05 µs 159.21 µs 159.41 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/savefile/deserialize
+                        time:   [1.6045 ms 1.6060 ms 1.6078 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) low mild
+  5 (5.00%) high severe
+minecraft_savedata/savefile/size 566991
+minecraft_savedata/savefile/zlib 239362
+minecraft_savedata/savefile/zstd 231478
+minecraft_savedata/savefile/zstd_time time:   [1.7486 ms 1.7486 ms 1.7486 ms] 132 MB/s
+
+minecraft_savedata/serde_json/serialize
+                        time:   [2.4355 ms 2.4376 ms 2.4401 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/serde_json/deserialize
+                        time:   [5.5520 ms 5.5556 ms 5.5594 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+minecraft_savedata/serde_json/size 1623191
+minecraft_savedata/serde_json/zlib 466527
+minecraft_savedata/serde_json/zstd 359157
+minecraft_savedata/serde_json/zstd_time time:   [4.2997 ms 4.2997 ms 4.2997 ms] 83 MB/s
+
+minecraft_savedata/simd-json/serialize
+                        time:   [1.6898 ms 1.6915 ms 1.6935 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/simd-json/deserialize
+                        time:   [3.7368 ms 3.7391 ms 3.7415 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+minecraft_savedata/simd-json/size 1623191
+minecraft_savedata/simd-json/zlib 466527
+minecraft_savedata/simd-json/zstd 359157
+minecraft_savedata/simd-json/zstd_time time:   [4.3293 ms 4.3293 ms 4.3293 ms] 82 MB/s
+
+minecraft_savedata/nanoserde/serialize
+                        time:   [209.26 µs 209.65 µs 210.13 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+minecraft_savedata/nanoserde/deserialize
+                        time:   [1.6331 ms 1.6347 ms 1.6365 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/nanoserde/size 567975
+minecraft_savedata/nanoserde/zlib 239930
+minecraft_savedata/nanoserde/zstd 231872
+minecraft_savedata/nanoserde/zstd_time time:   [1.7620 ms 1.7620 ms 1.7620 ms] 131 MB/s
+
+minecraft_savedata/bilrost/serialize (encode)
+                        time:   [784.09 µs 784.68 µs 785.35 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/bilrost/serialize (prepend)
+                        time:   [683.62 µs 684.30 µs 685.05 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/bilrost/deserialize
+                        time:   [2.6527 ms 2.6555 ms 2.6589 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) low mild
+  1 (1.00%) high severe
+minecraft_savedata/bilrost/size 489348
+minecraft_savedata/bilrost/zlib 281173
+minecraft_savedata/bilrost/zstd 249360
+minecraft_savedata/bilrost/zstd_time time:   [1.9108 ms 1.9108 ms 1.9108 ms] 130 MB/s
+
+minecraft_savedata/bilrost/borrow
+                        time:   [1.4051 ms 1.4066 ms 1.4081 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+
+minecraft_savedata/bitcode/serialize
+                        time:   [103.89 µs 104.08 µs 104.34 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+minecraft_savedata/bitcode/deserialize
+                        time:   [1.1214 ms 1.1226 ms 1.1239 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/bitcode/size 327688
+minecraft_savedata/bitcode/zlib 200947
+minecraft_savedata/bitcode/zstd 182040
+minecraft_savedata/bitcode/zstd_time time:   [571.0590 µs 571.0590 µs 571.0590 µs] 318 MB/s
+
+minecraft_savedata/bitcode/borrow
+                        time:   [115.45 µs 115.62 µs 115.84 µs]
+Found 8 outliers among 100 measurements (8.00%)
+  2 (2.00%) low mild
+  1 (1.00%) high mild
+  5 (5.00%) high severe
+
+minecraft_savedata/cbor4ii/serialize
+                        time:   [587.08 µs 588.39 µs 589.70 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  3 (3.00%) high mild
+minecraft_savedata/cbor4ii/deserialize
+                        time:   [3.6046 ms 3.6071 ms 3.6097 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+minecraft_savedata/cbor4ii/size 1109831
+minecraft_savedata/cbor4ii/zlib 344745
+minecraft_savedata/cbor4ii/zstd 274333
+minecraft_savedata/cbor4ii/zstd_time time:   [2.5087 ms 2.5087 ms 2.5087 ms] 109 MB/s
+
+minecraft_savedata/cbor4ii/borrow
+                        time:   [2.3882 ms 2.3904 ms 2.3926 ms]
+
+minecraft_savedata/flexbuffers/serialize
+                        time:   [5.5808 ms 5.5869 ms 5.5952 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) low mild
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/flexbuffers/deserialize
+                        time:   [5.0087 ms 5.0116 ms 5.0146 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+minecraft_savedata/flexbuffers/size 1187688
+minecraft_savedata/flexbuffers/zlib 557642
+minecraft_savedata/flexbuffers/zstd 553730
+minecraft_savedata/flexbuffers/zstd_time time:   [4.3329 ms 4.3329 ms 4.3329 ms] 127 MB/s
+
+minecraft_savedata/flexbuffers/borrow
+                        time:   [3.9096 ms 3.9119 ms 3.9144 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+
+minecraft_savedata/minicbor/serialize
+                        time:   [445.26 µs 445.71 µs 446.21 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/minicbor/deserialize
+                        time:   [2.7570 ms 2.7591 ms 2.7620 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/minicbor/size 428773
+minecraft_savedata/minicbor/zlib 249857
+minecraft_savedata/minicbor/zstd 228630
+minecraft_savedata/minicbor/zstd_time time:   [1.6125 ms 1.6125 ms 1.6125 ms] 141 MB/s
+
+minecraft_savedata/minicbor/borrow
+                        time:   [1.4620 ms 1.4639 ms 1.4662 ms]
+Found 10 outliers among 100 measurements (10.00%)
+  3 (3.00%) high mild
+  7 (7.00%) high severe
+
+minecraft_savedata/msgpacker/serialize
+                        time:   [272.40 µs 272.75 µs 273.23 µs]
+Found 8 outliers among 100 measurements (8.00%)
+  3 (3.00%) high mild
+  5 (5.00%) high severe
+minecraft_savedata/msgpacker/deserialize
+                        time:   [2.3038 ms 2.3045 ms 2.3053 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+minecraft_savedata/msgpacker/size 391251
+minecraft_savedata/msgpacker/zlib 236877
+minecraft_savedata/msgpacker/zstd 220395
+minecraft_savedata/msgpacker/zstd_time time:   [1.5357 ms 1.5357 ms 1.5357 ms] 143 MB/s
+
+minecraft_savedata/msgpacker/borrow
+                        time:   [1.0210 ms 1.0223 ms 1.0241 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+
+minecraft_savedata/postcard/serialize
+                        time:   [297.24 µs 297.44 µs 297.68 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/postcard/deserialize
+                        time:   [1.6974 ms 1.6984 ms 1.6995 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/postcard/size 367489
+minecraft_savedata/postcard/zlib 221913
+minecraft_savedata/postcard/zstd 207244
+minecraft_savedata/postcard/zstd_time time:   [1.4835 ms 1.4835 ms 1.4835 ms] 139 MB/s
+
+minecraft_savedata/postcard/borrow
+                        time:   [621.96 µs 622.77 µs 623.75 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+
+minecraft_savedata/buffa/serialize (populate + encode)
+                        time:   [2.4397 ms 2.4423 ms 2.4459 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/buffa/serialize (encode)
+                        time:   [810.22 µs 810.90 µs 811.79 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/buffa/deserialize (decode)
+                        time:   [2.5921 ms 2.5943 ms 2.5964 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+minecraft_savedata/buffa/deserialize (decode + convert)
+                        time:   [2.7226 ms 2.7251 ms 2.7282 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/buffa/size 596811
+minecraft_savedata/buffa/zlib 305319
+minecraft_savedata/buffa/zstd 268737
+minecraft_savedata/buffa/zstd_time time:   [2.1665 ms 2.1665 ms 2.1665 ms] 124 MB/s
+
+minecraft_savedata/buffa/borrow
+                        time:   [1.5659 ms 1.5671 ms 1.5682 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+minecraft_savedata/rmp-serde/serialize
+                        time:   [1.0517 ms 1.0529 ms 1.0542 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/rmp-serde/deserialize
+                        time:   [2.3317 ms 2.3345 ms 2.3378 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/rmp-serde/size 424533
+minecraft_savedata/rmp-serde/zlib 245214
+minecraft_savedata/rmp-serde/zstd 226077
+minecraft_savedata/rmp-serde/zstd_time time:   [1.5958 ms 1.5958 ms 1.5958 ms] 141 MB/s
+
+minecraft_savedata/rmp-serde/borrow
+                        time:   [1.2673 ms 1.2680 ms 1.2687 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+
+minecraft_savedata/ron/serialize
+                        time:   [5.5110 ms 5.5229 ms 5.5382 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/ron/deserialize
+                        time:   [18.459 ms 18.477 ms 18.503 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/ron/size 1465219
+minecraft_savedata/ron/zlib 434943
+minecraft_savedata/ron/zstd 342891
+minecraft_savedata/ron/zstd_time time:   [4.1592 ms 4.1592 ms 4.1592 ms] 82 MB/s
+
+minecraft_savedata/ron/borrow
+                        time:   [16.888 ms 16.897 ms 16.906 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+
+minecraft_savedata/serde-zap/serialize
+                        time:   [164.94 µs 165.16 µs 165.39 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/serde-zap/deserialize
+                        time:   [1.6449 ms 1.6461 ms 1.6475 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/serde-zap/size 367413
+minecraft_savedata/serde-zap/zlib 221291
+minecraft_savedata/serde-zap/zstd 206242
+minecraft_savedata/serde-zap/zstd_time time:   [1.4080 ms 1.4080 ms 1.4080 ms] 146 MB/s
+
+minecraft_savedata/serde-zap/borrow
+                        time:   [530.07 µs 530.90 µs 531.94 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) high mild
+  6 (6.00%) high severe
+
+minecraft_savedata/wincode/serialize
+                        time:   [169.48 µs 169.62 µs 169.77 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/wincode/deserialize
+                        time:   [1.5543 ms 1.5553 ms 1.5564 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+  5 (5.00%) high severe
+minecraft_savedata/wincode/size 566975
+minecraft_savedata/wincode/zlib 239350
+minecraft_savedata/wincode/zstd 231475
+minecraft_savedata/wincode/zstd_time time:   [1.7379 ms 1.7379 ms 1.7379 ms] 133 MB/s
+
+minecraft_savedata/wincode/borrow
+                        time:   [463.28 µs 463.86 µs 464.54 µs]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+
+minecraft_savedata/zerompk/serialize
+                        time:   [287.23 µs 287.54 µs 287.90 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/zerompk/deserialize
+                        time:   [1.8860 ms 1.8870 ms 1.8880 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/zerompk/size 416025
+minecraft_savedata/zerompk/zlib 243812
+minecraft_savedata/zerompk/zstd 224965
+minecraft_savedata/zerompk/zstd_time time:   [1.5888 ms 1.5888 ms 1.5888 ms] 141 MB/s
+
+minecraft_savedata/zerompk/borrow
+                        time:   [807.65 µs 808.57 µs 809.58 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high severe
+
+minecraft_savedata/capnp/serialize
+                        time:   [360.67 µs 361.14 µs 361.65 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/capnp/access (validated on-demand with error)
+                        time:   [47.884 ns 47.921 ns 47.962 ns]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/capnp/read (validated on-demand with error)
+                        time:   [343.90 ns 344.36 ns 344.86 ns]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/capnp/size 803896
+minecraft_savedata/capnp/zlib 335606
+minecraft_savedata/capnp/zstd 280744
+minecraft_savedata/capnp/zstd_time time:   [2.4968 ms 2.4968 ms 2.4968 ms] 112 MB/s
+
+minecraft_savedata/capnp/serialize (packed)
+                        time:   [767.01 µs 767.60 µs 768.31 µs]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/capnp/read (packed)
+                        time:   [326.54 µs 326.89 µs 327.33 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/capnp/size (packed) 489017
+minecraft_savedata/capnp/zlib (packed) 293127
+minecraft_savedata/capnp/zstd (packed) 271528
+minecraft_savedata/capnp/zstd_time (packed) time:   [1.7791 ms 1.7791 ms 1.7791 ms] 152 MB/s
+
+minecraft_savedata/flatbuffers/serialize
+                        time:   [2.8355 ms 2.8364 ms 2.8373 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+minecraft_savedata/flatbuffers/access (unvalidated)
+                        time:   [1.3053 ns 1.3062 ns 1.3073 ns]
+Found 9 outliers among 100 measurements (9.00%)
+  4 (4.00%) low mild
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+minecraft_savedata/flatbuffers/access (validated upfront with error)
+                        time:   [1.5389 ms 1.5398 ms 1.5412 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  3 (3.00%) low mild
+  2 (2.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/flatbuffers/read (unvalidated)
+                        time:   [1.0205 µs 1.0229 µs 1.0261 µs]
+Found 11 outliers among 100 measurements (11.00%)
+  3 (3.00%) low mild
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+minecraft_savedata/flatbuffers/read (validated upfront with error)
+                        time:   [1.5436 ms 1.5455 ms 1.5472 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/flatbuffers/size 849472
+minecraft_savedata/flatbuffers/zlib 347816
+minecraft_savedata/flatbuffers/zstd 294871
+minecraft_savedata/flatbuffers/zstd_time time:   [2.4459 ms 2.4459 ms 2.4459 ms] 120 MB/s
+
+minecraft_savedata/rkyv/serialize
+                        time:   [237.93 µs 238.13 µs 238.36 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+minecraft_savedata/rkyv/access (unvalidated)
+                        time:   [539.33 ps 539.79 ps 540.31 ps]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+minecraft_savedata/rkyv/access (validated upfront with error)
+                        time:   [299.05 µs 299.27 µs 299.52 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) high mild
+  5 (5.00%) high severe
+minecraft_savedata/rkyv/read (unvalidated)
+                        time:   [78.777 ns 78.941 ns 79.127 ns]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/rkyv/read (validated upfront with error)
+                        time:   [299.09 µs 299.38 µs 299.70 µs]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+minecraft_savedata/rkyv/update (unvalidated)
+                        time:   [1.0779 µs 1.0786 µs 1.0793 µs]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+minecraft_savedata/rkyv/deserialize (unvalidated)
+                        time:   [1.3191 ms 1.3199 ms 1.3207 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+minecraft_savedata/rkyv/deserialize (validated upfront with error)
+                        time:   [1.6658 ms 1.6672 ms 1.6688 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+  5 (5.00%) high severe
+minecraft_savedata/rkyv/size 603776
+minecraft_savedata/rkyv/zlib 254776
+minecraft_savedata/rkyv/zstd 219421
+minecraft_savedata/rkyv/zstd_time time:   [1.6192 ms 1.6192 ms 1.6192 ms] 135 MB/s
+
+mk48/bin-proto/serialize
+                        time:   [3.6046 ms 3.6070 ms 3.6094 ms]
+mk48/bin-proto/deserialize
+                        time:   [5.2051 ms 5.2086 ms 5.2122 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) low mild
+  2 (2.00%) high mild
+mk48/bin-proto/size 1791489
+mk48/bin-proto/zlib 1127998
+mk48/bin-proto/zstd 1051146
+mk48/bin-proto/zstd_time time:   [7.3291 ms 7.3291 ms 7.3291 ms] 143 MB/s
+
+mk48/borsh/serialize    time:   [1.6587 ms 1.6619 ms 1.6657 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+mk48/borsh/deserialize  time:   [2.5976 ms 2.6019 ms 2.6061 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) low mild
+  1 (1.00%) high mild
+mk48/borsh/size 1521989
+mk48/borsh/zlib 1108471
+mk48/borsh/zstd 1038528
+mk48/borsh/zstd_time time:   [7.0751 ms 7.0751 ms 7.0751 ms] 146 MB/s
+
+mk48/ciborium/serialize time:   [13.760 ms 13.771 ms 13.781 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mk48/ciborium/deserialize
+                        time:   [30.130 ms 30.152 ms 30.174 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+mk48/ciborium/size 6012373
+mk48/ciborium/zlib 1695146
+mk48/ciborium/zstd 1465025
+mk48/ciborium/zstd_time time:   [17.2832 ms 17.2832 ms 17.2832 ms] 84 MB/s
+
+mk48/flexon/serialize   time:   [8.1699 ms 8.1765 ms 8.1836 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+mk48/flexon/deserialize time:   [15.677 ms 15.690 ms 15.704 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mk48/flexon/size 9390461
+mk48/flexon/zlib 2391679
+mk48/flexon/zstd 1842767
+mk48/flexon/zstd_time time:   [29.0421 ms 29.0421 ms 29.0421 ms] 63 MB/s
+
+mk48/prost/serialize (populate + encode)
+                        time:   [7.9886 ms 8.0113 ms 8.0339 ms]
+mk48/prost/serialize (encode)
+                        time:   [4.8595 ms 4.8781 ms 4.8972 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mk48/prost/deserialize (decode)
+                        time:   [6.2541 ms 6.2593 ms 6.2651 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mk48/prost/deserialize (decode + convert)
+                        time:   [6.8258 ms 6.8315 ms 6.8373 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+mk48/prost/size 1859886
+mk48/prost/zlib 1338076
+mk48/prost/zstd 1295351
+mk48/prost/zstd_time time:   [8.7637 ms 8.7637 ms 8.7637 ms] 147 MB/s
+
+mk48/protobuf/serialize (populate + encode)
+                        time:   [9.9946 ms 10.004 ms 10.014 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high severe
+mk48/protobuf/serialize (encode)
+                        time:   [4.0238 ms 4.0262 ms 4.0287 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mk48/protobuf/deserialize (decode)
+                        time:   [9.3986 ms 9.4039 ms 9.4094 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mk48/protobuf/deserialize (decode + convert)
+                        time:   [10.163 ms 10.171 ms 10.180 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+mk48/protobuf/size 1859886
+mk48/protobuf/zlib 1338076
+mk48/protobuf/zstd 1295351
+mk48/protobuf/zstd_time time:   [8.7597 ms 8.7597 ms 8.7597 ms] 147 MB/s
+
+mk48/protobuf4/serialize (populate + encode)
+                        time:   [23.664 ms 23.907 ms 24.166 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  8 (8.00%) high mild
+mk48/protobuf4/serialize (encode)
+                        time:   [6.3141 ms 6.3309 ms 6.3495 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+mk48/protobuf4/deserialize (decode, unvalidated)
+                        time:   [7.6742 ms 7.6798 ms 7.6860 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high severe
+mk48/protobuf4/deserialize (decode + convert)
+                        time:   [16.766 ms 16.780 ms 16.796 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  3 (3.00%) high mild
+  3 (3.00%) high severe
+mk48/protobuf4/size 1859886
+mk48/protobuf4/zlib 1338076
+mk48/protobuf4/zstd 1295351
+mk48/protobuf4/zstd_time time:   [8.7866 ms 8.7866 ms 8.7866 ms] 147 MB/s
+
+mk48/savefile/serialize time:   [577.24 µs 577.56 µs 577.90 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+mk48/savefile/deserialize
+                        time:   [2.2735 ms 2.2754 ms 2.2773 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+mk48/savefile/size 1791505
+mk48/savefile/zlib 1128012
+mk48/savefile/zstd 1051153
+mk48/savefile/zstd_time time:   [7.3750 ms 7.3750 ms 7.3750 ms] 142 MB/s
+
+mk48/serde_json/serialize
+                        time:   [13.007 ms 13.017 ms 13.030 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+mk48/serde_json/deserialize
+                        time:   [24.127 ms 24.153 ms 24.179 ms]
+mk48/serde_json/size 9390461
+mk48/serde_json/zlib 2391679
+mk48/serde_json/zstd 1842767
+mk48/serde_json/zstd_time time:   [29.6429 ms 29.6429 ms 29.6429 ms] 62 MB/s
+
+mk48/simd-json/serialize
+                        time:   [8.1505 ms 8.1541 ms 8.1578 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  4 (4.00%) high mild
+mk48/simd-json/deserialize
+                        time:   [32.233 ms 32.440 ms 32.643 ms]
+mk48/simd-json/size 9390461
+mk48/simd-json/zlib 2391679
+mk48/simd-json/zstd 1842767
+mk48/simd-json/zstd_time time:   [29.3872 ms 29.3872 ms 29.3872 ms] 62 MB/s
+
+mk48/nanoserde/serialize
+                        time:   [810.48 µs 811.05 µs 811.61 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  2 (2.00%) low mild
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+mk48/nanoserde/deserialize
+                        time:   [2.2198 ms 2.2215 ms 2.2233 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+mk48/nanoserde/size 1812404
+mk48/nanoserde/zlib 1134820
+mk48/nanoserde/zstd 1053109
+mk48/nanoserde/zstd_time time:   [7.4377 ms 7.4377 ms 7.4377 ms] 141 MB/s
+
+mk48/bilrost/serialize (encode)
+                        time:   [3.7476 ms 3.7506 ms 3.7538 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+mk48/bilrost/serialize (prepend)
+                        time:   [2.0623 ms 2.0641 ms 2.0661 ms]
+Found 1 outliers among 100 measurements (1.00%)
+  1 (1.00%) high mild
+mk48/bilrost/deserialize
+                        time:   [6.6743 ms 6.6783 ms 6.6824 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+mk48/bilrost/size 1704643
+mk48/bilrost/zlib 1294259
+mk48/bilrost/zstd 1245668
+mk48/bilrost/zstd_time time:   [8.3892 ms 8.3892 ms 8.3892 ms] 148 MB/s
+
+mk48/bitcode/serialize  time:   [604.76 µs 605.73 µs 606.84 µs]
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+mk48/bitcode/deserialize
+                        time:   [2.0660 ms 2.0672 ms 2.0684 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  2 (2.00%) high mild
+mk48/bitcode/size 971318
+mk48/bitcode/zlib 878034
+mk48/bitcode/zstd 850340
+mk48/bitcode/zstd_time time:   [2.3363 ms 2.3363 ms 2.3363 ms] 363 MB/s
+
+mk48/cbor4ii/serialize  time:   [1.9710 ms 1.9762 ms 1.9843 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  2 (2.00%) low mild
+  5 (5.00%) high severe
+mk48/cbor4ii/deserialize
+                        time:   [13.176 ms 13.278 ms 13.468 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+mk48/cbor4ii/size 6012539
+mk48/cbor4ii/zlib 1695215
+mk48/cbor4ii/zstd 1464951
+mk48/cbor4ii/zstd_time time:   [17.2646 ms 17.2646 ms 17.2646 ms] 84 MB/s
+
+mk48/flexbuffers/serialize
+                        time:   [27.319 ms 27.345 ms 27.375 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+mk48/flexbuffers/deserialize
+                        time:   [24.250 ms 24.267 ms 24.285 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+mk48/flexbuffers/size 5352680
+mk48/flexbuffers/zlib 2658295
+mk48/flexbuffers/zstd 2777967
+mk48/flexbuffers/zstd_time time:   [25.4006 ms 25.4006 ms 25.4006 ms] 109 MB/s
+
+mk48/minicbor/serialize time:   [1.6975 ms 1.6988 ms 1.7000 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+mk48/minicbor/deserialize
+                        time:   [8.2032 ms 8.2091 ms 8.2159 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+mk48/minicbor/size 1777386
+mk48/minicbor/zlib 1276218
+mk48/minicbor/zstd 1252558
+mk48/minicbor/zstd_time time:   [8.7757 ms 8.7757 ms 8.7757 ms] 142 MB/s
+
+mk48/msgpacker/serialize
+                        time:   [870.23 µs 870.64 µs 871.13 µs]
+Found 4 outliers among 100 measurements (4.00%)
+  1 (1.00%) high mild
+  3 (3.00%) high severe
+mk48/msgpacker/deserialize
+                        time:   [4.1623 ms 4.1656 ms 4.1695 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  5 (5.00%) high severe
+mk48/msgpacker/size 1458773
+mk48/msgpacker/zlib 1156055
+mk48/msgpacker/zstd 1137788
+mk48/msgpacker/zstd_time time:   [6.7110 ms 6.7110 ms 6.7110 ms] 169 MB/s
+
+mk48/postcard/serialize time:   [1.4238 ms 1.4247 ms 1.4257 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  4 (4.00%) high mild
+  3 (3.00%) high severe
+mk48/postcard/deserialize
+                        time:   [3.3771 ms 3.3786 ms 3.3802 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  6 (6.00%) high mild
+  1 (1.00%) high severe
+mk48/postcard/size 1311281
+mk48/postcard/zlib 1083900
+mk48/postcard/zstd 1041434
+mk48/postcard/zstd_time time:   [5.8486 ms 5.8486 ms 5.8486 ms] 178 MB/s
+
+mk48/buffa/serialize (populate + encode)
+                        time:   [6.5916 ms 6.5948 ms 6.5985 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  5 (5.00%) high mild
+  1 (1.00%) high severe
+mk48/buffa/serialize (encode)
+                        time:   [3.0916 ms 3.0939 ms 3.0966 ms]
+Found 9 outliers among 100 measurements (9.00%)
+  2 (2.00%) high mild
+  7 (7.00%) high severe
+mk48/buffa/deserialize (decode)
+                        time:   [6.1598 ms 6.1656 ms 6.1722 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  6 (6.00%) high severe
+mk48/buffa/deserialize (decode + convert)
+                        time:   [7.1579 ms 7.1616 ms 7.1655 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  3 (3.00%) high mild
+mk48/buffa/size 1859886
+mk48/buffa/zlib 1338076
+mk48/buffa/zstd 1295351
+mk48/buffa/zstd_time time:   [8.7875 ms 8.7875 ms 8.7875 ms] 147 MB/s
+
+mk48/rmp-serde/serialize
+                        time:   [6.7644 ms 6.7690 ms 6.7740 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mk48/rmp-serde/deserialize
+                        time:   [7.6163 ms 7.6209 ms 7.6261 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+mk48/rmp-serde/size 1745322
+mk48/rmp-serde/zlib 1261627
+mk48/rmp-serde/zstd 1228923
+mk48/rmp-serde/zstd_time time:   [8.0378 ms 8.0378 ms 8.0378 ms] 152 MB/s
+
+mk48/ron/serialize      time:   [31.167 ms 31.216 ms 31.288 ms]
+Found 7 outliers among 100 measurements (7.00%)
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+mk48/ron/deserialize    time:   [107.11 ms 107.21 ms 107.34 ms]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mk48/ron/size 8677703
+mk48/ron/zlib 2233642
+mk48/ron/zstd 1826180
+mk48/ron/zstd_time time:   [28.8724 ms 28.8724 ms 28.8724 ms] 63 MB/s
+
+mk48/serde-zap/serialize
+                        time:   [698.70 µs 699.07 µs 699.48 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  3 (3.00%) high mild
+  2 (2.00%) high severe
+mk48/serde-zap/deserialize
+                        time:   [3.3969 ms 3.3983 ms 3.4001 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) high mild
+  4 (4.00%) high severe
+mk48/serde-zap/size 1406257
+mk48/serde-zap/zlib 1117802
+mk48/serde-zap/zstd 1062438
+mk48/serde-zap/zstd_time time:   [7.9641 ms 7.9641 ms 7.9641 ms] 133 MB/s
+
+mk48/wincode/serialize  time:   [508.52 µs 508.84 µs 509.15 µs]
+Found 2 outliers among 100 measurements (2.00%)
+  1 (1.00%) high mild
+  1 (1.00%) high severe
+mk48/wincode/deserialize
+                        time:   [1.9175 ms 1.9188 ms 1.9201 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+mk48/wincode/size 1791489
+mk48/wincode/zlib 1127998
+mk48/wincode/zstd 1051146
+mk48/wincode/zstd_time time:   [7.3251 ms 7.3251 ms 7.3251 ms] 143 MB/s
+
+mk48/zerompk/serialize  time:   [884.19 µs 884.53 µs 884.92 µs]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low severe
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+mk48/zerompk/deserialize
+                        time:   [3.8598 ms 3.8628 ms 3.8662 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  2 (2.00%) high mild
+  2 (2.00%) high severe
+mk48/zerompk/size 1675866
+mk48/zerompk/zlib 1230968
+mk48/zerompk/zstd 1195006
+mk48/zerompk/zstd_time time:   [7.8546 ms 7.8546 ms 7.8546 ms] 152 MB/s
+
+mk48/capnp/serialize    time:   [1.9484 ms 1.9491 ms 1.9499 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  2 (2.00%) high mild
+  1 (1.00%) high severe
+mk48/capnp/access (validated on-demand with error)
+                        time:   [47.592 ns 47.618 ns 47.649 ns]
+Found 9 outliers among 100 measurements (9.00%)
+  1 (1.00%) low mild
+  3 (3.00%) high mild
+  5 (5.00%) high severe
+mk48/capnp/read (validated on-demand with error)
+                        time:   [343.08 ns 343.37 ns 343.71 ns]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) high mild
+  6 (6.00%) high severe
+mk48/capnp/size 2724288
+mk48/capnp/zlib 1546992
+mk48/capnp/zstd 1239111
+mk48/capnp/zstd_time time:   [10.6547 ms 10.6547 ms 10.6547 ms] 116 MB/s
+
+mk48/capnp/serialize (packed)
+                        time:   [3.2205 ms 3.2214 ms 3.2223 ms]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+mk48/capnp/read (packed)
+                        time:   [1.1738 ms 1.1745 ms 1.1751 ms]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low severe
+  3 (3.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+mk48/capnp/size (packed) 1616255
+mk48/capnp/zlib (packed) 1278764
+mk48/capnp/zstd (packed) 1125654
+mk48/capnp/zstd_time (packed) time:   [6.0821 ms 6.0821 ms 6.0821 ms] 185 MB/s
+
+mk48/flatbuffers/serialize
+                        time:   [3.3438 ms 3.3461 ms 3.3488 ms]
+Found 3 outliers among 100 measurements (3.00%)
+  1 (1.00%) high mild
+  2 (2.00%) high severe
+mk48/flatbuffers/access (unvalidated)
+                        time:   [1.1110 ns 1.1122 ns 1.1135 ns]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low severe
+  2 (2.00%) low mild
+  5 (5.00%) high mild
+  2 (2.00%) high severe
+mk48/flatbuffers/access (validated upfront with error)
+                        time:   [3.7704 ms 3.7714 ms 3.7725 ms]
+Found 4 outliers among 100 measurements (4.00%)
+  3 (3.00%) high mild
+  1 (1.00%) high severe
+mk48/flatbuffers/read (unvalidated)
+                        time:   [1.8699 µs 1.8707 µs 1.8718 µs]
+Found 10 outliers among 100 measurements (10.00%)
+  7 (7.00%) high mild
+  3 (3.00%) high severe
+mk48/flatbuffers/read (validated upfront with error)
+                        time:   [3.7740 ms 3.7760 ms 3.7783 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  5 (5.00%) high mild
+  3 (3.00%) high severe
+mk48/flatbuffers/size 2325620
+mk48/flatbuffers/zlib 1439185
+mk48/flatbuffers/zstd 1268060
+mk48/flatbuffers/zstd_time time:   [9.7378 ms 9.7378 ms 9.7378 ms] 130 MB/s
+
+mk48/rkyv/serialize     time:   [759.58 µs 760.03 µs 760.52 µs]
+Found 5 outliers among 100 measurements (5.00%)
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+mk48/rkyv/access (unvalidated)
+                        time:   [538.53 ps 540.71 ps 543.32 ps]
+Found 10 outliers among 100 measurements (10.00%)
+  4 (4.00%) high mild
+  6 (6.00%) high severe
+mk48/rkyv/access (validated upfront with error)
+                        time:   [444.29 µs 444.96 µs 445.81 µs]
+Found 9 outliers among 100 measurements (9.00%)
+  3 (3.00%) high mild
+  6 (6.00%) high severe
+mk48/rkyv/read (unvalidated)
+                        time:   [184.08 ns 184.16 ns 184.25 ns]
+Found 7 outliers among 100 measurements (7.00%)
+  1 (1.00%) low mild
+  4 (4.00%) high mild
+  2 (2.00%) high severe
+mk48/rkyv/read (validated upfront with error)
+                        time:   [444.38 µs 444.68 µs 445.01 µs]
+Found 10 outliers among 100 measurements (10.00%)
+  1 (1.00%) low severe
+  6 (6.00%) high mild
+  3 (3.00%) high severe
+mk48/rkyv/update (unvalidated)
+                        time:   [290.57 ns 290.80 ns 291.07 ns]
+Found 6 outliers among 100 measurements (6.00%)
+  1 (1.00%) low severe
+  4 (4.00%) high mild
+  1 (1.00%) high severe
+mk48/rkyv/deserialize (unvalidated)
+                        time:   [1.8445 ms 1.8456 ms 1.8469 ms]
+Found 6 outliers among 100 measurements (6.00%)
+  2 (2.00%) high mild
+  4 (4.00%) high severe
+mk48/rkyv/deserialize (validated upfront with error)
+                        time:   [2.3776 ms 2.3791 ms 2.3809 ms]
+Found 8 outliers among 100 measurements (8.00%)
+  4 (4.00%) high mild
+  4 (4.00%) high severe
+mk48/rkyv/size 2075936
+mk48/rkyv/zlib 1383779
+mk48/rkyv/zstd 1210377
+mk48/rkyv/zstd_time time:   [9.3752 ms 9.3752 ms 9.3752 ms] 129 MB/s
+
