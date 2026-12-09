@@ -2,6 +2,8 @@
 pub mod bench_bilrost;
 #[cfg(feature = "bin-proto")]
 pub mod bench_bin_proto;
+#[cfg(feature = "bincode-next")]
+pub mod bench_bincode_next;
 #[cfg(feature = "bitcode")]
 pub mod bench_bitcode;
 #[cfg(feature = "borsh")]

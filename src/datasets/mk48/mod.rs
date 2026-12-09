@@ -50,6 +50,10 @@ use crate::{generate_vec, Generate};
     derive(bin_proto::BitEncode, bin_proto::BitDecode),
     bin_proto(discriminant_type = u8),
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -420,6 +424,10 @@ fn generate_velocity(rng: &mut impl Rng) -> i16 {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -647,6 +655,10 @@ impl bench_protobuf4::Serialize for Transform {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -817,6 +829,10 @@ impl bench_protobuf4::Serialize for Guidance {
 #[cfg_attr(
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
+)]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
@@ -1169,6 +1185,10 @@ impl bench_protobuf4::Serialize for Contact {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -1391,6 +1411,10 @@ impl bench_protobuf4::Serialize for TerrainUpdate {
 #[cfg_attr(
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
+)]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
@@ -1627,6 +1651,10 @@ impl bench_protobuf4::Serialize for Update {
 #[cfg_attr(
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
+)]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(

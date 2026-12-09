@@ -51,6 +51,10 @@ use crate::{generate_vec, Generate};
     derive(bin_proto::BitEncode, bin_proto::BitDecode),
     bin_proto(discriminant_type = u8),
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -250,6 +254,10 @@ impl From<proto4::minecraft_savedata::GameType> for GameType {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -286,6 +294,10 @@ pub struct Item {
 
 #[derive(PartialEq)]
 #[cfg_attr(feature = "bilrost", derive(bilrost::Message))]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::BorrowDecode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(feature = "minicbor", derive(minicbor::Encode, minicbor::Decode))]
 #[cfg_attr(feature = "msgpacker", derive(msgpacker::MsgPackerBorrowed))]
@@ -484,6 +496,10 @@ impl bench_protobuf4::Serialize for Item {
 #[cfg_attr(
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
+)]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
@@ -712,6 +728,10 @@ impl bench_protobuf4::Serialize for Abilities {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -773,6 +793,10 @@ pub struct Entity {
 
 #[derive(PartialEq)]
 #[cfg_attr(feature = "bilrost", derive(bilrost::Message))]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::BorrowDecode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(feature = "minicbor", derive(minicbor::Encode, minicbor::Decode))]
 #[cfg_attr(feature = "msgpacker", derive(msgpacker::MsgPackerBorrowed))]
@@ -1331,6 +1355,10 @@ impl bench_protobuf4::Serialize for Entity {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -1381,6 +1409,10 @@ pub struct RecipeBook {
 
 #[derive(PartialEq)]
 #[cfg_attr(feature = "bilrost", derive(bilrost::Message))]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::BorrowDecode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(feature = "minicbor", derive(minicbor::Encode, minicbor::Decode))]
 #[cfg_attr(feature = "msgpacker", derive(msgpacker::MsgPackerBorrowed))]
@@ -1741,6 +1773,10 @@ impl bench_protobuf4::Serialize for RecipeBook {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -1826,6 +1862,10 @@ pub struct Player {
 
 #[derive(PartialEq)]
 #[cfg_attr(feature = "bilrost", derive(bilrost::Message))]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::BorrowDecode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(feature = "minicbor", derive(minicbor::Encode, minicbor::Decode))]
 #[cfg_attr(feature = "msgpacker", derive(msgpacker::MsgPackerBorrowed))]
@@ -2654,6 +2694,10 @@ impl bench_protobuf4::Serialize for Player {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -2685,6 +2729,10 @@ pub struct Players {
 
 #[derive(PartialEq)]
 #[cfg_attr(feature = "bilrost", derive(bilrost::Message))]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::BorrowDecode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(feature = "minicbor", derive(minicbor::Encode, minicbor::Decode))]
 #[cfg_attr(feature = "msgpacker", derive(msgpacker::MsgPackerBorrowed))]

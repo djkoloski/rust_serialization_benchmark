@@ -5,6 +5,8 @@ use rand_pcg::Lcg64Xsh32;
 use rust_serialization_benchmark::bench_bilrost;
 #[cfg(feature = "bin-proto")]
 use rust_serialization_benchmark::bench_bin_proto;
+#[cfg(feature = "bincode-next")]
+use rust_serialization_benchmark::bench_bincode_next;
 #[cfg(feature = "bitcode")]
 use rust_serialization_benchmark::bench_bitcode;
 #[cfg(feature = "borsh")]
@@ -116,6 +118,9 @@ macro_rules! bench_unvarying {
     ) => {
         #[cfg(feature = "bilrost")]
         bench_bilrost::$bench_fn($BENCH, $c, &$data);
+
+        #[cfg(feature = "bincode-next")]
+        bench_bincode_next::$bench_fn($BENCH, $c, &$data);
 
         #[cfg(feature = "bitcode")]
         bench_bitcode::$bench_fn($BENCH, $c, &$data);

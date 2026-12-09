@@ -46,6 +46,10 @@ use crate::Generate;
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -216,6 +220,10 @@ impl bench_protobuf4::Serialize for Vector3 {
 #[cfg_attr(
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
+)]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
@@ -405,6 +413,10 @@ impl bench_protobuf4::Serialize for Triangle {
 #[cfg_attr(
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
+)]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(

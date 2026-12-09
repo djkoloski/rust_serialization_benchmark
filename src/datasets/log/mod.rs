@@ -46,6 +46,10 @@ use crate::Generate;
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -283,6 +287,10 @@ impl bench_protobuf4::Serialize for Address {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -325,6 +333,10 @@ pub struct Log {
 
 #[derive(PartialEq)]
 #[cfg_attr(feature = "bilrost", derive(bilrost::Message))]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::BorrowDecode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(feature = "minicbor", derive(minicbor::Encode, minicbor::Decode))]
 #[cfg_attr(feature = "msgpacker", derive(msgpacker::MsgPackerBorrowed))]
@@ -622,6 +634,10 @@ impl bench_protobuf4::Serialize for Log {
     feature = "bin-proto",
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::Decode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(
     feature = "borsh",
@@ -653,6 +669,10 @@ pub struct Logs {
 
 #[derive(PartialEq)]
 #[cfg_attr(feature = "bilrost", derive(bilrost::Message))]
+#[cfg_attr(
+    feature = "bincode-next",
+    derive(bincode_next::Encode, bincode_next::BorrowDecode)
+)]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
 #[cfg_attr(feature = "minicbor", derive(minicbor::Encode, minicbor::Decode))]
 #[cfg_attr(feature = "msgpacker", derive(msgpacker::MsgPackerBorrowed))]
