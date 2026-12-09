@@ -913,6 +913,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 
 [[package]]
+name = "fearless_simd"
+version = "1.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6a7107516a8be9a4ffe92495f3dbfe04348be0ad18f17c67a1d846511f99e599"
+
+[[package]]
 name = "find-msvc-tools"
 version = "0.1.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1477,6 +1483,29 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f31827a206f56af32e590ba56d5d2d085f558508192593743f16b2306495269f"
 dependencies = [
  "cc",
+]
+
+[[package]]
+name = "icode"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e4c03e91cf6676dfa0bbdd270360232e91cb723b0983d4a3626e1c8d89b8f4e3"
+dependencies = [
+ "fearless_simd",
+ "icode_derive",
+ "thiserror 2.0.21",
+ "typeid",
+]
+
+[[package]]
+name = "icode_derive"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "70ae1af7454fd8acefef46dbf914c9ab95b61686befa1f1c9b822b2f9d125fb5"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
 ]
 
 [[package]]
@@ -2599,6 +2628,7 @@ dependencies = [
  "flatc-rust",
  "flexbuffers",
  "flexon",
+ "icode",
  "libflate",
  "minicbor",
  "msgpacker",

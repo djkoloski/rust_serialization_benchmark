@@ -23,6 +23,8 @@ use rust_serialization_benchmark::bench_flatbuffers;
 use rust_serialization_benchmark::bench_flexbuffers;
 #[cfg(feature = "flexon")]
 use rust_serialization_benchmark::bench_flexon;
+#[cfg(feature = "icode")]
+use rust_serialization_benchmark::bench_icode;
 #[cfg(feature = "minicbor")]
 use rust_serialization_benchmark::bench_minicbor;
 #[cfg(feature = "msgpacker")]
@@ -125,6 +127,9 @@ macro_rules! bench_unvarying {
 
         #[cfg(feature = "flexbuffers")]
         bench_flexbuffers::$bench_fn($BENCH, $c, &$data);
+
+        #[cfg(feature = "icode")]
+        bench_icode::$bench_fn($BENCH, $c, &$data);
 
         #[cfg(feature = "minicbor")]
         bench_minicbor::$bench_fn($BENCH, $c, &$data);
