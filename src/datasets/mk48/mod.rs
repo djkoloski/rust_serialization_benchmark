@@ -51,6 +51,7 @@ use crate::{generate_vec, Generate};
     bin_proto(discriminant_type = u8),
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
+#[cfg_attr(feature = "icode", derive(icode::Encode, icode::Decode))]
 #[cfg_attr(
     feature = "borsh",
     derive(borsh::BorshSerialize, borsh::BorshDeserialize)
@@ -421,6 +422,7 @@ fn generate_velocity(rng: &mut impl Rng) -> i16 {
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
+#[cfg_attr(feature = "icode", derive(icode::Encode, icode::Decode))]
 #[cfg_attr(
     feature = "borsh",
     derive(borsh::BorshSerialize, borsh::BorshDeserialize)
@@ -648,6 +650,7 @@ impl bench_protobuf4::Serialize for Transform {
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
+#[cfg_attr(feature = "icode", derive(icode::Encode, icode::Decode))]
 #[cfg_attr(
     feature = "borsh",
     derive(borsh::BorshSerialize, borsh::BorshDeserialize)
@@ -819,6 +822,7 @@ impl bench_protobuf4::Serialize for Guidance {
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
+#[cfg_attr(feature = "icode", derive(icode::Encode, icode::Decode))]
 #[cfg_attr(
     feature = "borsh",
     derive(borsh::BorshSerialize, borsh::BorshDeserialize)
@@ -1170,6 +1174,7 @@ impl bench_protobuf4::Serialize for Contact {
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
+#[cfg_attr(feature = "icode", derive(icode::Encode, icode::Decode))]
 #[cfg_attr(
     feature = "borsh",
     derive(borsh::BorshSerialize, borsh::BorshDeserialize)
@@ -1393,6 +1398,7 @@ impl bench_protobuf4::Serialize for TerrainUpdate {
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
+#[cfg_attr(feature = "icode", derive(icode::Encode, icode::Decode))]
 #[cfg_attr(
     feature = "borsh",
     derive(borsh::BorshSerialize, borsh::BorshDeserialize)
@@ -1629,6 +1635,7 @@ impl bench_protobuf4::Serialize for Update {
     derive(bin_proto::BitEncode, bin_proto::BitDecode)
 )]
 #[cfg_attr(feature = "bitcode", derive(bitcode::Encode, bitcode::Decode))]
+#[cfg_attr(feature = "icode", derive(icode::Encode, icode::Decode))]
 #[cfg_attr(
     feature = "borsh",
     derive(borsh::BorshSerialize, borsh::BorshDeserialize)
