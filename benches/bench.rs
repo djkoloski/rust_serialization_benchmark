@@ -51,6 +51,8 @@ use rust_serialization_benchmark::bench_serde_json;
 use rust_serialization_benchmark::bench_serde_zap;
 #[cfg(feature = "simd-json")]
 use rust_serialization_benchmark::bench_simd_json;
+#[cfg(feature = "sonic-rs")]
+use rust_serialization_benchmark::bench_sonic_rs;
 #[cfg(feature = "wincode")]
 use rust_serialization_benchmark::bench_wincode;
 #[cfg(feature = "zerompk")]
@@ -146,6 +148,9 @@ macro_rules! bench_unvarying {
 
         #[cfg(feature = "serde-zap")]
         bench_serde_zap::$bench_fn($BENCH, $c, &$data);
+
+        #[cfg(feature = "sonic-rs")]
+        bench_sonic_rs::$bench_fn($BENCH, $c, &$data);
 
         #[cfg(feature = "wincode")]
         bench_wincode::$bench_fn($BENCH, $c, &$data);

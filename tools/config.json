@@ -33,6 +33,7 @@
         "flexon": "json",
         "serde_json": "json",
         "simd-json": "json",
+        "sonic-rs": "json",
         "msgpacker": "messagepack",
         "rmp-serde": "messagepack",
         "zerompk": "messagepack",
