@@ -60,6 +60,7 @@ flexon = { version = "=0.4.9", features = [
     "simd",
     "std",
 ], optional = true, default-features = false }
+jiter = { version = "=0.21.0", features = ["serde"], optional = true }
 minicbor = { version = "=2.3.1", optional = true, features = [
     "alloc",
     "derive",
@@ -111,6 +112,7 @@ default-encoding-set = [
     "flatbuffers",
     "flexbuffers",
     "flexon",
+    "jiter",
     "minicbor",
     "msgpacker",
     "nanoserde",
@@ -132,7 +134,7 @@ default-encoding-set = [
 # Grouped features for comparing different implementations for a specific encoding
 all-cbor = ["cbor4ii", "ciborium"]
 all-messagepack = ["msgpacker", "rmp-serde", "zerompk"]
-all-json = ["flexon", "serde_json", "simd-json"]
+all-json = ["flexon", "jiter", "serde_json", "simd-json"]
 all-protobuf = ["buffa", "prost", "protobuf", "protobuf4"]
 
 # Enable to also benchmark compressing the encoded data with zstd and zlib. Enabled by default,

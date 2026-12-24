@@ -20,6 +20,8 @@ pub mod bench_flatbuffers;
 pub mod bench_flexbuffers;
 #[cfg(feature = "flexon")]
 pub mod bench_flexon;
+#[cfg(feature = "jiter")]
+pub mod bench_jiter;
 #[cfg(feature = "minicbor")]
 pub mod bench_minicbor;
 #[cfg(feature = "msgpacker")]
