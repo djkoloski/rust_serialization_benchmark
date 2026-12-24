@@ -48,6 +48,8 @@ pub mod bench_serde_json;
 pub mod bench_serde_zap;
 #[cfg(feature = "simd-json")]
 pub mod bench_simd_json;
+#[cfg(feature = "sonic-rs")]
+pub mod bench_sonic_rs;
 #[cfg(feature = "wincode")]
 pub mod bench_wincode;
 #[cfg(feature = "zerompk")]
